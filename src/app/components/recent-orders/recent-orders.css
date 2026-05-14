@@ -1,0 +1,61 @@
+.orders-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.orders-card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  font-size: 0.8rem;
+  color: #666;
+  text-transform: uppercase;
+  border-bottom: 1px solid #f0f2f5;
+}
+
+td {
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+  color: #333;
+  border-bottom: 1px solid #f0f2f5;
+}
+
+.status-badge {
+  padding: 0.2rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.delivered {
+  background-color: #dcfce7;
+  color: #16a34a;
+}
+
+.pending {
+  background-color: #fef9c3;
+  color: #ca8a04;
+}
+
+.processing {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+
+.cancelled {
+  background-color: #fee2e2;
+  color: #dc2626;
+}

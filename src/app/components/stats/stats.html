@@ -1,0 +1,12 @@
+<div class="stats-grid">
+  <div class="stat-card" *ngFor="let card of cards">
+    <div class="stat-top">
+      <span class="stat-icon">{{ card.icon }}</span>
+      <span class="stat-change" [class.up]="card.up" [class.down]="!card.up">
+        {{ card.change }}
+      </span>
+    </div>
+    <h3 class="stat-value">{{ card.value }}</h3>
+    <p class="stat-title">{{ card.title }}</p>
+  </div>
+</div>
